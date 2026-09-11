@@ -20,6 +20,6 @@ def require_admin(func):
 def access_tea_inventory(role):
     print("Access Granted")
 
-
+  
 access_tea_inventory("user")
 access_tea_inventory("admin")
