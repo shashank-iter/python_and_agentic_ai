@@ -1,0 +1,2 @@
+- Enforcing structuted output using Pydantic
+-
